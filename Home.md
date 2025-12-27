@@ -49,16 +49,6 @@ flowchart TD
     TEST --> DEPLOY
     DEPLOY --> SEC
 
-    click INIT "01-initialize"
-    click ARCH "02-architecture"
-    click AUTH "03-authentication"
-    click DATA "04-data-layer"
-    click ROUTE "05-routing"
-    click SERVER "06-server-functions"
-    click COMP "07-components"
-    click TEST "08-testing"
-    click DEPLOY "09-deployment"
-    click SEC "10-security"
 ```
 
 ## Document Index
