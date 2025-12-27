@@ -76,9 +76,9 @@ flowchart TD
 | Role | Path |
 |------|------|
 | New contributor | [Initialize](01-initialize) → [Architecture](02-architecture) |
-| Frontend | → [Routing](05-routing) → [Components](07-components) |
-| Backend | → [Authentication](03-authentication) → [Data Layer](04-data-layer) → [Server Functions](06-server-functions) |
-| DevOps | → [Deployment](09-deployment) → [Security](10-security) |
+| Frontend | Initialize → Architecture → [Routing](05-routing) → [Components](07-components) |
+| Backend | Initialize → Architecture → [Authentication](03-authentication) → [Data Layer](04-data-layer) → [Server Functions](06-server-functions) |
+| DevOps | Initialize → Architecture → [Deployment](09-deployment) → [Security](10-security) |
 
 ## Stack
 
