@@ -49,6 +49,16 @@ flowchart TD
     TEST --> DEPLOY
     DEPLOY --> SEC
 
+    style INIT fill:#22c55e,stroke:#16a34a,color:#fff
+    style ARCH fill:#3b82f6,stroke:#2563eb,color:#fff
+    style AUTH fill:#3b82f6,stroke:#2563eb,color:#fff
+    style DATA fill:#3b82f6,stroke:#2563eb,color:#fff
+    style ROUTE fill:#a855f7,stroke:#9333ea,color:#fff
+    style SERVER fill:#a855f7,stroke:#9333ea,color:#fff
+    style COMP fill:#a855f7,stroke:#9333ea,color:#fff
+    style TEST fill:#f97316,stroke:#ea580c,color:#fff
+    style DEPLOY fill:#f97316,stroke:#ea580c,color:#fff
+    style SEC fill:#f97316,stroke:#ea580c,color:#fff
 ```
 
 ## Document Index
