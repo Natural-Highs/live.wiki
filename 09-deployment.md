@@ -11,6 +11,13 @@ flowchart LR
     TEST --> BUILD[Build]
     BUILD --> DEPLOY[Netlify]
     DOPPLER[Doppler] -.-> DEPLOY
+
+    style PR fill:#22c55e,stroke:#16a34a,color:#fff
+    style LINT fill:#3b82f6,stroke:#2563eb,color:#fff
+    style TEST fill:#3b82f6,stroke:#2563eb,color:#fff
+    style BUILD fill:#a855f7,stroke:#9333ea,color:#fff
+    style DEPLOY fill:#f97316,stroke:#ea580c,color:#fff
+    style DOPPLER fill:#a855f7,stroke:#9333ea,color:#fff
 ```
 
 ## Quick Reference

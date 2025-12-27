@@ -27,6 +27,15 @@ flowchart TB
     end
 
     EDGE --> AUTH --> APP --> DATA
+
+    style HTTPS fill:#f97316,stroke:#ea580c,color:#fff
+    style HEADERS fill:#f97316,stroke:#ea580c,color:#fff
+    style SESSION fill:#3b82f6,stroke:#2563eb,color:#fff
+    style PASSKEY fill:#3b82f6,stroke:#2563eb,color:#fff
+    style VALIDATE fill:#a855f7,stroke:#9333ea,color:#fff
+    style GUARDS fill:#a855f7,stroke:#9333ea,color:#fff
+    style RULES fill:#22c55e,stroke:#16a34a,color:#fff
+    style ENCRYPT fill:#22c55e,stroke:#16a34a,color:#fff
 ```
 
 ## Session Security
