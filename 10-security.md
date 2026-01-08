@@ -77,7 +77,7 @@ All server function inputs validated with Zod:
 
 ```typescript
 const schema = z.object({
-  email: z.string().email(),
+  email: z.email(),
   name: z.string().min(2).max(50)
 })
 
